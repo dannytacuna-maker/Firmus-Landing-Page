@@ -1,0 +1,16 @@
+---
+description: Always deploy Firmus landing changes to Vercel production
+alwaysApply: true
+---
+
+# Always deploy to Vercel
+
+After completing UI or code changes for this project, always deploy to Vercel production without asking:
+
+```bash
+npx vercel deploy --prod --yes
+```
+
+- Do this at the end of a change set once the work builds cleanly.
+- Return the production URL (`https://firmus-landing.vercel.app`) when done.
+- Do not wait for the user to request a deploy unless the deploy fails.
